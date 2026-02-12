@@ -1,0 +1,16 @@
+# Rust
+/target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+
+# Profiler output
+.profile/
+
+# OS
+.DS_Store
